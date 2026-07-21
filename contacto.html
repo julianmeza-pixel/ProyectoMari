@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>All about me</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+</head>
+<body>
+<form action ="service.contacto.php" method = "post">
+ <div align = center>
+  <div class="mb-1">
+    <label for="nombre" class="form-label">Nombre completo:</label>
+    <input type="text" name="nombre" class="form-control" id="nombre" aria-describedby="emailHelp">
+  </div>
+    <div class="mb-1">
+    <label for="edad" class="form-label">Edad:</label>
+    <input type="number" name="edad" class="form-control" id="edad" aria-describedby="emailHelp">
+  </div>
+  <div class="mb-1">
+    <label for="cumple" class="form-label">Fecha de nacimiento:</label>
+    <input type="date" name="cumple" class="form-control" id="cumple" aria-describedby="emailHelp">
+  </div>
+  <fieldset>
+    <legend>Mascotas:</legend>
+    <label for="cuan">Cuantas:</label>
+    <input type="number" id="cuan" name="cuan"><br><br>
+    <label for="especie">Nombre (Especie):</label>
+    <input type="text" id="especie" name="especie"><br><br>
+ </fieldset>
+    <div class="mb-1">
+    <label for="snack" class="form-label">Snack favorito:</label>
+    <input type="text" name="snack" class="form-control" id="snack" aria-describedby="emailHelp">
+  </div>
+    <div class="mb-1">
+    <label for="friend" class="form-label">Mejor Amigo:</label>
+    <input type="text" name="friend" class="form-control" id="friend" aria-describedby="emailHelp">
+  </div>
+  <fieldset>
+    <legend>Familia/Cuantos son:</legend>
+    <label for="hermanos">Hermanos:</label>
+    <input type="number" id="hermanos" name="hermanos"><br><br>
+    <label for="hermanas">Hermanas:</label>
+    <input type="number" id="hermanas" name="hermanas"><br><br>
+    <label for="orden">Orden de nacimiento:</label>
+    <input type="text" id="orden" name="orden"><br><br>
+    <label for="nomfam">Nombres familia:</label>
+    <input type="text" id="nomfam" name="nomfam"><br><br>
+ </fieldset>
+   <div class="mb-1">
+    <label for="color" class="form-label">Color favorito:</label>
+    <input type="color" name="color" class="form-control" id="color" aria-describedby="emailHelp">
+  </div>
+   <div class="mb-1">
+    <label for="tema" class="form-label">Tema favorito:</label>
+   <textarea type="text" name="tema" class="form-control" id="tema" aria-describedby="emailHelp"></textarea>
+  </div>
+   <div class="mb-1">
+    <label for="lugar" class="form-label">Lugar favorito:</label>
+    <input type="text" name="lugar" class="form-control" id="lugar" aria-describedby="emailHelp">
+  </div>
+   <div class="mb-1">
+    <label for="hobbie" class="form-label">Hobbies:</label>
+    <textarea type="text" name="hobbie" class="form-control" id="hobbie" aria-describedby="emailHelp"></textarea>
+  </div>
+   <div class="mb-1">
+    <label for="bravo" class="form-label">Cosas que me ponen bravo:</label>
+    <textarea type="text" name="bravo" class="form-control" id="bravo" aria-describedby="emailHelp"></textarea>
+  </div>
+   <div class="mb-1">
+    <label for="feliz" class="form-label">Cosas que me ponen feliz:</label>
+    <textarea type="text" name="feliz" class="form-control" id="feliz" aria-describedby="emailHelp"></textarea>
+  </div>
+  <div>
+    <button type="submit" class="btn btn-primary">Enviar</button>
+  </div>
+</form>
+    
+</body>
+</html>
